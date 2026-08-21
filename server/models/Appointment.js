@@ -17,7 +17,7 @@ const appointmentSchema = new mongoose.Schema(
     doctor: { type: String, required: true, trim: true },
     reason: { type: String, default: "" },
     scheduledFor: { type: Date, required: true },
-    statue:{type:String,enum:["requested","confirmed","cancelled"],default:"requested"},
+    status:{type:String,enum:["requested","confirmed","cancelled"],default:"requested"},
     owner:{type:mongoose.Schema.Types.ObjectId, ref:"User",required:true,index:true}
 
     // TODO (Task 6.1): add status with the enum and default shown above
